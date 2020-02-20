@@ -71,8 +71,11 @@ Value Type (Y): 32 = 32-Bit, 16 = 16-Bit, 8 = 8-Bit
 
 Operations (Z): == = Equal, != = Not Equal, < = Lesser, > = Greater
 _______________________________________________________________________________________________________
-if1(A,X,V)              DAAAAAAA 00XXVVVV -> Checks the value at address A and compares it to value V. If the
-                        condition is true, it activates 1 line of code.
+if1(A,X,V)
+
+DAAAAAAA 00XXVVVV -> Checks the value at address A and compares it to value V. If the
+
+condition is true, it activates 1 line of code.
 
 Operations (X): == = Equal, != = Not Equal, < = Lesser, > = Greater
 _______________________________________________________________________________________________________
