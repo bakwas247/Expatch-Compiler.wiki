@@ -10,16 +10,22 @@ ________________________________________________________________________________
 ## Increment and Decrement Address
 
 change8bit(A,V)         300000VV 0AAAAAAA -> Increases the value of address A by the value V (8-bit)
+
 V can be negative
+
                         301000VV 0AAAAAAA -> Decreases the value of address A by the value V (8-bit)
 _______________________________________________________________________________________________________
 change16bit(A,V)        3020VVVV 0AAAAAAA -> Increases the value of address A by the value V (16-bit)
+
 V can be negative
+
                         3030VVVV 0AAAAAAA -> Decreases the value of address A by the value V (16-bit)
 _______________________________________________________________________________________________________
 change32bit(A,V)        30400000 0AAAAAAA |-> Increases the value of address A by the value V (32-bit)
                         VVVVVVVV 00000000 |
+
 V can be negative
+
                         30500000 0AAAAAAA |-> Decreases the value of address A by the value V (32-bit)
                         VVVVVVVV 00000000 | 
 _______________________________________________________________________________________________________
